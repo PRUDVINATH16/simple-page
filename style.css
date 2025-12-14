@@ -1,0 +1,341 @@
+/* DESIGN SYSTEM 
+    Based on Knowledge Base: 8pt Grid, 60-30-10 Colors, Major Third Type Scale
+*/
+:root {
+    /* Colors */
+    --clr-bg: #FFFFFF;
+    --clr-surface: #F9FAFB;
+    --clr-text-main: #111827;
+    --clr-text-muted: #6B7280;
+    --clr-primary: #059669; /* Brand Green */
+    --clr-primary-dark: #047857;
+    --clr-accent: #D97706;  /* CTA Orange */
+    --clr-border: #E5E7EB;
+
+    /* Spacing (8pt Grid) */
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-6: 48px;
+    --space-8: 64px;
+    --space-10: 80px;
+
+    /* Typography */
+    --font-stack: 'Inter', sans-serif;
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.25rem;
+    --text-xl: 1.563rem;
+    --text-2xl: 1.953rem;
+    
+    /* Layout */
+    --container-width: 1100px;
+    --radius: 8px;
+}
+
+/* RESET & BASE */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: var(--font-stack);
+    color: var(--clr-text-main);
+    background-color: var(--clr-bg);
+    line-height: 1.6;
+}
+
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; transition: color 0.2s; }
+ul { list-style: none; }
+
+/* LAYOUT UTILITIES */
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 var(--space-2);
+}
+
+.center-text { text-align: center; }
+
+/* PLACEHOLDERS (To mimic images in wireframe) */
+.placeholder-img {
+    background-color: #E5E7EB;
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--clr-text-muted);
+    font-weight: 600;
+    width: 100%;
+}
+.aspect-5-3 { aspect-ratio: 5 / 3; }
+.aspect-4-3 { aspect-ratio: 4 / 3; }
+.aspect-16-9 { aspect-ratio: 16 / 9; }
+.dark-bg { background-color: #1F2937; color: white; }
+
+/* --- 1. HEADER --- */
+.site-header {
+    border-bottom: 1px solid var(--clr-border);
+}
+
+/* Row 1: Utility */
+.utility-bar {
+    background-color: var(--clr-surface);
+    padding: var(--space-1) 0;
+    font-size: var(--text-xs);
+    color: var(--clr-text-muted);
+}
+.utility-flex {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--space-3);
+}
+
+/* Row 2: Brand */
+.brand-bar {
+    padding: var(--space-3) 0;
+    text-align: center;
+}
+.logo-placeholder {
+    font-size: var(--text-lg);
+    font-weight: 700;
+    color: var(--clr-text-main);
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+}
+
+/* Row 3: Nav */
+.main-nav {
+    padding: var(--space-2) 0;
+}
+.nav-list {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-4);
+}
+.nav-list a {
+    font-weight: 600;
+    font-size: var(--text-sm);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding-bottom: 4px;
+}
+.nav-list a:hover, .nav-list a.active {
+    color: var(--clr-primary);
+    border-bottom: 2px solid var(--clr-primary);
+}
+
+/* --- 2. HERO --- */
+.hero-section {
+    padding: var(--space-8) 0;
+}
+.grid-2-col {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr; /* Image wider than text */
+    gap: var(--space-6);
+    align-items: center;
+}
+.hero-title {
+    font-size: var(--text-2xl);
+    line-height: 1.2;
+    margin-bottom: var(--space-2);
+}
+.price-tag {
+    font-size: var(--text-xl);
+    color: var(--clr-primary);
+    font-weight: 700;
+    margin-bottom: var(--space-2);
+}
+.hero-bullets {
+    margin: var(--space-3) 0;
+}
+.hero-bullets li {
+    margin-bottom: var(--space-1);
+    display: flex;
+    align-items: center;
+}
+.hero-bullets li::before {
+    content: "✓";
+    color: var(--clr-primary);
+    margin-right: var(--space-1);
+    font-weight: bold;
+}
+.btn {
+    display: inline-block;
+    padding: var(--space-2) var(--space-4);
+    border-radius: var(--radius);
+    font-weight: 600;
+    cursor: pointer;
+}
+.btn-primary {
+    background-color: var(--clr-accent);
+    color: white;
+}
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+/* --- 3. FEATURES (Zig Zag) --- */
+.features-section {
+    padding: var(--space-10) 0;
+    background-color: var(--clr-surface);
+}
+.section-title {
+    font-size: var(--text-xl);
+    margin-bottom: var(--space-6);
+    font-weight: 700;
+    position: relative;
+    padding-bottom: var(--space-2);
+}
+/* Features Grid */
+.feature-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+}
+.feature-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-6);
+    align-items: center;
+}
+.feature-text h3 {
+    font-size: var(--text-lg);
+    margin-bottom: var(--space-2);
+}
+
+/* --- 4. VIDEO --- */
+.video-section {
+    padding: var(--space-10) 0;
+}
+.video-stage {
+    margin: var(--space-4) auto;
+    max-width: 800px;
+    position: relative;
+}
+.play-button {
+    font-size: 3rem;
+    margin-bottom: var(--space-2);
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.play-button:hover { transform: scale(1.1); }
+
+.video-thumbs-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-2);
+    max-width: 800px;
+    margin: 0 auto;
+}
+.thumb {
+    aspect-ratio: 16/9;
+    background-color: #E5E7EB;
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+.thumb.active, .thumb:hover {
+    border: 3px solid var(--clr-primary);
+}
+
+/* --- 5. GALLERY (CSS Scroll Snap) --- */
+.gallery-section {
+    padding: var(--space-8) 0;
+}
+.carousel-container {
+    width: 100%;
+    overflow-x: auto;
+    /* CSS Magic for scrolling */
+    scroll-snap-type: x mandatory; 
+    padding-bottom: var(--space-3);
+    -webkit-overflow-scrolling: touch;
+}
+.carousel-track {
+    display: flex;
+    gap: var(--space-2);
+    padding: 0 var(--space-2); /* Side padding */
+}
+.carousel-card {
+    min-width: 300px; /* Desktop width */
+    aspect-ratio: 1/1;
+    background: linear-gradient(135deg, #d1fae5, #34d399);
+    border-radius: var(--radius);
+    scroll-snap-align: center; /* Snap to center */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #065f46;
+}
+
+/* --- 6. SPECS TABLE --- */
+.specs-section {
+    padding: var(--space-10) 0;
+    background-color: var(--clr-surface);
+}
+.table-wrapper {
+    overflow-x: auto; /* Scroll table on mobile if needed */
+}
+.specs-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+.specs-table td, .specs-table th {
+    padding: var(--space-2);
+    text-align: left;
+    border-bottom: 1px solid var(--clr-border);
+}
+.table-group-header th {
+    background-color: #F3F4F6;
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--clr-text-muted);
+    padding-top: var(--space-3);
+}
+/* Zebra Striping */
+.specs-table tr:not(.table-group-header):nth-child(even) {
+    background-color: #FAFAFA;
+}
+.spec-label { font-weight: 600; width: 40%; }
+.spec-value { color: var(--clr-text-muted); }
+
+.site-footer {
+    padding: var(--space-6) 0;
+    color: var(--clr-text-muted);
+    font-size: var(--text-sm);
+    border-top: 1px solid var(--clr-border);
+}
+
+/* --- RESPONSIVE MEDIA QUERIES --- */
+@media (max-width: 768px) {
+    /* 1. Stack Hero */
+    .grid-2-col {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .hero-bullets li { justify-content: center; }
+
+    /* 2. Stack Features */
+    .feature-row, .feature-row.reverse {
+        grid-template-columns: 1fr;
+        /* Ensure image is always on top on mobile */
+        display: flex;
+        flex-direction: column;
+    }
+    
+    /* 3. Adjust Carousel for Mobile */
+    .carousel-card {
+        min-width: 80vw; /* Take up 80% of screen width */
+    }
+
+    /* 4. Nav Stack */
+    .nav-list {
+        flex-wrap: wrap;
+        gap: var(--space-2);
+    }
+}

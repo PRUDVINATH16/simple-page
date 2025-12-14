@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="utility-bar">
+            <div class="container utility-flex">
+                <a href="#">Support</a>
+                <a href="#">Store Locator</a>
+                <a href="#">Login / Sign Up</a>
+            </div>
+        </div>
+
+        <div class="brand-bar">
+            <div class="container">
+                <div class="logo-placeholder">
+                    <span class="logo-icon">🔷</span> BRAND LOGO
+                </div>
+            </div>
+        </div>
+
+        <nav class="main-nav">
+            <div class="container">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="active">Product</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#specs">Specifications</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container grid-2-col">
+                <div class="hero-media">
+                    <div class="placeholder-img aspect-5-3">
+                        Product Image (5:3)
+                    </div>
+                </div>
+                <div class="hero-content">
+                    <h1 class="hero-title">Premium Wireless Audio Series X</h1>
+                    <div class="price-tag">$299.00</div>
+                    <p class="hero-desc">
+                        Experience high-fidelity sound with our latest noise-canceling technology. 
+                        Designed for professionals who demand clarity and comfort all day long.
+                    </p>
+                    <ul class="hero-bullets">
+                        <li>Active Noise Cancellation</li>
+                        <li>30-Hour Battery Life</li>
+                        <li>Premium Memory Foam</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Add to Cart</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+            <div class="container">
+                <h2 class="section-title">Key Features</h2>
+                
+                <div class="feature-grid">
+                    <div class="feature-row">
+                        <div class="feature-text">
+                            <h3>Ergonomic Design</h3>
+                            <p>Crafted to fit perfectly. The lightweight frame ensures you can wear them for hours without fatigue.</p>
+                        </div>
+                        <div class="feature-media">
+                            <div class="placeholder-img aspect-4-3">Feature Image 1</div>
+                        </div>
+                    </div>
+
+                    <div class="feature-row reverse">
+                        <div class="feature-media">
+                            <div class="placeholder-img aspect-4-3">Feature Image 2</div>
+                        </div>
+                        <div class="feature-text">
+                            <h3>Crystal Clear Audio</h3>
+                            <p>Powered by 40mm drivers that deliver deep bass and crisp highs for an immersive experience.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-row">
+                        <div class="feature-text">
+                            <h3>Instant Connectivity</h3>
+                            <p>Seamlessly switch between devices with Bluetooth 5.2 multipoint technology.</p>
+                        </div>
+                        <div class="feature-media">
+                            <div class="placeholder-img aspect-4-3">Feature Image 3</div>
+                        </div>
+                    </div>
+
+                    <div class="feature-row reverse">
+                        <div class="feature-media">
+                            <div class="placeholder-img aspect-4-3">Feature Image 4</div>
+                        </div>
+                        <div class="feature-text">
+                            <h3>All Day Battery</h3>
+                            <p>Get up to 30 hours of playtime on a single charge. Quick charge gives 5 hours in 10 minutes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="video-gallery" class="video-section">
+            <div class="container">
+                <h2 class="section-title center-text">Video Gallery</h2>
+                
+                <div class="video-stage">
+                    <div class="placeholder-img aspect-16-9 dark-bg">
+                        <div class="play-button">▶</div>
+                        <span>Main Video Player</span>
+                    </div>
+                </div>
+
+                <div class="video-thumbs-row">
+                    <div class="thumb active"></div>
+                    <div class="thumb"></div>
+                    <div class="thumb"></div>
+                    <div class="thumb"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">Product Gallery</h2>
+            </div>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <div class="carousel-card">Image 1</div>
+                    <div class="carousel-card">Image 2</div>
+                    <div class="carousel-card">Image 3</div>
+                    <div class="carousel-card">Image 4</div>
+                    <div class="carousel-card">Image 5</div>
+                    <div class="carousel-card">Image 6</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="specs" class="specs-section">
+            <div class="container">
+                <h2 class="section-title">Technical Specifications</h2>
+                
+                <div class="table-wrapper">
+                    <table class="specs-table">
+                        <tr class="table-group-header">
+                            <th colspan="2">General</th>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Model Name</td>
+                            <td class="spec-value">Series X Pro</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Weight</td>
+                            <td class="spec-value">240g</td>
+                        </tr>
+
+                        <tr class="table-group-header">
+                            <th colspan="2">Audio</th>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Driver Type</td>
+                            <td class="spec-value">Dynamic</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Frequency Response</td>
+                            <td class="spec-value">20Hz - 20,000Hz</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Impedance</td>
+                            <td class="spec-value">32 Ohms</td>
+                        </tr>
+
+                        <tr class="table-group-header">
+                            <th colspan="2">Connectivity</th>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Bluetooth Version</td>
+                            <td class="spec-value">5.2</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Range</td>
+                            <td class="spec-value">10m / 33ft</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container center-text">
+            <p>&copy; 2025 Product Brand. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
